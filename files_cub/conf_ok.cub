@@ -1,0 +1,18 @@
+F 220,100,0
+
+
+NO ./textures/no.xpm
+SO ./textures/so.xpm
+
+C 225,30,111          
+WE ./textures/we.xpm
+EA ./textures/ea.xpm
+
+
+
+
+111111
+100001
+10N001
+100001
+111111
